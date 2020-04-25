@@ -1,5 +1,8 @@
 ## **General Background**
-THE ASSOCIATION WAS FOUNDED IN 2013 BY THREE OFFICERS OF THE CHERRY UNIT GRADUATES WHO TRAVELED IN THE FAR EAST AND WERE EXPOSED TO THE UNIMAGINABLE AMOUNT OF ISRAELIS TRAVELING IN THIRD WORLD COUNTRIES DURING THE "GREAT TRIP" (AN ESTIMATED 450,000 BACKPACKERS A DECADE). IT WAS THOUGHT THAT IF WE WERE ABLE TO LEVERAGE THIS VAST INFRASTRUCTURE WE COULD DO A LOT OF GOOD AND ALSO SHOWCASE THE BEAUTIFUL AND TRUE FACES OF ISRAEL AND IDF GRADUATES IN THE WORLD.
+"Heroes for Life" is a Zionist Israeli organization that capitalizes on the fact that tens of thousands of Israelis travel after their military service, enlisting and encouraging those graduating from military to volunteer in humanitarian services in these poor countries.
+The goal, in addition to helping the poor and developing countries, is also portraying Israel and the IDF from a humanitarian angle, shedding light on how they are making the world a better place and showing all the good work they perform around the world. 
+The association was established in 2013 by three officers who served together in an elite unit for eight years.
+The association has been active for five years, and assists around 7220 children each year.
 
 ## **Project Goal**
 
