@@ -2,6 +2,6 @@
 
 ***
 #### Main actors:
-* Manager
+* Manager (Director of association)
 * Volunteers
 * Candidates
