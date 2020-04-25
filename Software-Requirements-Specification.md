@@ -10,3 +10,4 @@
 | 6 | Manager able to generate statistics of expeditions (basic CRM) | functional |
 | 7 | Volunteers able to change status of candidates | functional | 
 | 8 | Manager can track progress of volunteers | functional  |
+| 9 | Send a confirmation reply for the candidates, either via SMS or email, as soon as they sign up | Non-Functional |
