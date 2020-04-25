@@ -1,4 +1,4 @@
-Software Requirements Specification
+# Software Requirements Specification
 
 | Req ID | Requirement Description | Functional / Non-Functional |
 | - | --- | ---|
@@ -7,4 +7,7 @@ Software Requirements Specification
 | 3 | Registration with different permissions: Manager, Volunteers | non-functional |
 | 4 | Availability - DB will be available 24/7 | functional |
 | 5 | friendly interface for manager to watch-over volunteers | functional?? |
-| 6 | Manager able to seek for statistics of expeditions | functional |
+| 6 | Manager able to generate statistics of expeditions (basic CRM) | functional |
+| 7 | Volunteers able to change status of candidates | ?? | 
+| 8 | Manager can track progress of volunteers | ?? |
+| 9 | 
