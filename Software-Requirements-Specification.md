@@ -1,7 +1,10 @@
 Software Requirements Specification
 
-| Req ID
- | Requirement Description | Functional / Non-Functional |
+| Req ID | Requirement Description | Functional / Non-Functional |
 | - | --- | ---|
-| 1 | List all *new or modified* files |
-| 2 | Show file differences that **haven't been** staged |
+| 1 | Build Database for registered candidates | functional |
+| 2 | Database supports different browsers | functional |
+| 3 | Registration with different permissions: Manager, Volunteers | non-functional |
+| 4 | Availability - DB will be available 24/7 | functional |
+| 5 | friendly interface for manager to watch-over volunteers | functional?? |
+| 6 | Manager able to seek for statistics of expeditions | functional |
