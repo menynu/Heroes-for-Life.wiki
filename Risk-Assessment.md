@@ -3,6 +3,7 @@
 | 1 | Lack of knowledge | Slow progress creating the project | delay with Schedule | 75% | VH | 1 | Zoom meeting and divide the tasks between members |
 | 2 | One of the team members doesn't give much time to project | Since we all students and some are working or other activities, The project might be not on first priority | Non-compliance with assignments \ delay with schedule & tasks| 65% | VH | 1 | Collaborate and set times for meeting in advance for the project|
 | 3 | The DB we got would not support the functionality we need | The DB suppose to give us tools to create the CRM (statistics) | The client might be unsatisfied| 40% | VH | 2 | Perform demo tests |
-|  |  |  |  |  |  |  | |
-|  |  |  |  |  |  |  | |
-|  |  |  |  |  |  |  | |
+| 4 | Client decide to change requirements | change in requirements may cause to re-plan and change priorities  | Delay in schedule \ might not meets the requirements | 25% | H | 3 | At first we match expectations, understand the requirements and the team modes to actions |
+| 5 | Failure to comply with required assignments | Incorrect division of times and work between team members | Delay in schedule | 20% | VH | 3 | Cooperate between all team members and set tasks for each capabilities |
+| 6 | One of the team members retires | One of the team member decide to retire\quit in middle of project | delay finding a replace \ the member task would be divided by other members | 5% | H | 4 | Full cooperation between all team members. mutual aid when needed. perform weekly meeting to get update and find solution if any need help |
+|  |  |  |  |  |  |  |  | 
