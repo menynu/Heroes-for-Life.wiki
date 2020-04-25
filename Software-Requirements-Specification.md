@@ -4,7 +4,7 @@
 | - | --- | ---|
 | 1 | Build Database for registered candidates | functional |
 | 2 | Database supports different browsers | functional |
-| 3 | Registration with different permissions: Manager, Volunteers | non-functional |
+| 3 | Registration and Login abilities for Managers and Volunteers, each with different permissions | Non-Functional |
 | 4 | Availability - DB will be available 24/7 | functional |
 | 5 | interface for manager to watch-over volunteers | functional |
 | 6 | Manager able to generate statistics of expeditions (basic CRM) | functional |
