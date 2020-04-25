@@ -1,1 +1,0 @@
-![hfl: use case](https://imgur.com/uJBrbuM)
