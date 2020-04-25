@@ -20,3 +20,11 @@ The association work to increase the humanitarian supports by Israeli post army 
 * Manager
 * Volunteers
 * Candidates
+
+***
+
+#### Our Team:
+- Meny Nunberg
+- Gal Abitbul
+- Ben Cohen
+- Majd Jaber
