@@ -6,8 +6,7 @@
 | 2 | Database supports different browsers | functional |
 | 3 | Registration with different permissions: Manager, Volunteers | non-functional |
 | 4 | Availability - DB will be available 24/7 | functional |
-| 5 | friendly interface for manager to watch-over volunteers | functional?? |
+| 5 | interface for manager to watch-over volunteers | functional |
 | 6 | Manager able to generate statistics of expeditions (basic CRM) | functional |
-| 7 | Volunteers able to change status of candidates | ?? | 
-| 8 | Manager can track progress of volunteers | ?? |
-| 9 | 
+| 7 | Volunteers able to change status of candidates | functional | 
+| 8 | Manager can track progress of volunteers | functional  |
