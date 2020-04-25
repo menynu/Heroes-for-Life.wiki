@@ -7,6 +7,6 @@ The association has been active for five years, and assists around 7220 children
 ## **Project Goal**
 
 * Create Database that contains all the relevant candidates from registration form.
-* make friendly user interface for manager to generate different reports.
+* make user interface for manager to generate different reports.
 * make interface for volunteer to change status of candidates
 * make the organization manager satisfied
