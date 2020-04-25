@@ -16,10 +16,6 @@ The association work to increase the humanitarian supports by Israeli post army 
 * Create basic CRM (generate reports & statistics of candidates & expeditions)
 
 ***
-#### Main actors:
-* Manager
-* Volunteers
-* Candidates
 
 ***
 
