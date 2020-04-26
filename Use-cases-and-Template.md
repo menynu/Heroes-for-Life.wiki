@@ -8,7 +8,7 @@
 ***
 |**Name**|**Login**|
 |--|--|
-|Brief Description|The actor login into the system DB|
+|Brief Description|The actor login into the DB system|
 |Actors|1.Volunteers<br>2. Manager (Director of association)|
 |Pre-conditions|The actor must to have a user name and password|
 |Basic Flow|1.Enter a userName <br> 2. Enter password <br> 3. Press on the button login <br> 4. If the login has been successfully performed, the user will be allowed to log in accordingly|
