@@ -44,6 +44,6 @@
 |Brief Description| User may edit or generate statistic reports |
 |Actors|1.Manager <br>2. Volunteers|
 |Pre-conditions|The actor already logged in to gain permission |
-|Basic Flow|1.Select one of the desired tabs for statistic <br> 2. Press generate report <br> 3. Get statistic (SQL queries) <br> 4. (Optional) Send report to mail <br> 5. **(Volunteer):** <br>   a. Select expedition <br>   b. Edit if contact has made\changed <br>   c. Press save <br> 5. **(Manager):** <br>  a. Select by volunteer <br>   b. display last changes|
+|Basic Flow|1.Select one of the desired tabs for statistic <br> 2. Press generate report <br> 3. Get statistic (SQL queries) <br> 4. (Optional) Send report to mail <br> 5. **(Volunteer):** <br>   a. Select expedition <br>   b. Edit if contact has made\changed <br>   c. Press save <br> 6. **(Manager):** <br>  a. Select by volunteer <br>   b. display last changes|
 |Post-condition| ... ? |
 |Exception Flow|3.If the query is empty (might be because of new expedition) message will appear |
