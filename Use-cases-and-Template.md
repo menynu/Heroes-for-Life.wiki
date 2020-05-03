@@ -15,6 +15,27 @@
 |Post-condition|Authorized user permission to log in|
 |Exception Flow|4.if the access is not approved, an error message will be displayed accordingly.|
 
+**
+
+|*Name|Registration*|
+|--|--|
+|Brief Description|The candidate registers in the DB system, choosing a destination and date for a trip|
+|Actors|Candidates|
+|Pre-conditions|The actor must have an email and a valid phone number|
+|Basic Flow|1. Enter full name <br> 2. Enter an email address <br> 3. Choose gender <br> 4. Enter age <br> 5. Enter home address <br> 6. Enter cellphone number <br> 7 Choose date and destination for the desired trip <br> 8. Fill extra information about previous military or national services <br> 9. List the languages the candidate is fluent in <br> 10. Press on the Submit Button <br> 11. If all the appropriate fields have been filled, the candidate will  be registered successfully, and his details will be saved in the database|
+|Post-condition|The candidate will receive an SMS verification message saying the registration was successful|
+|Exception Flow|11. If there were any empty fields when the Submit Button was pressed, an error message will pop that tells him to Please fill in all required fields|
+
+**
+|Name| Volunteer Progress Tracking|
+|--|--|
+|Brief Description| Administrators can track the volunteer progress in the training process.|
+|Actors| Administrator, Volunteer, DB.|
+|Pre-conditions| The actor must exist in the DB.|
+|Basic Flow|1. Administrator enter the system <br> 2. Choose the Volunteer by ID field <br> 3. Choose field "Training" <br> 4. Check the progress <br> |
+|Post-condition| Administrator can change the fields|
+|Exception Flow|11. If there were any error fields when the admin looking for the volunteer, an error message will pop|
 
 
+**
 
