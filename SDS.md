@@ -10,7 +10,11 @@ This document will outline in detail the software architecture and design for th
 ![Arch-tier](https://user-images.githubusercontent.com/33396923/82128398-973d1100-97c3-11ea-84f1-db9b4a3ab924.jpg)
 
 # Department Diagram
-![DepDiag](https://user-images.githubusercontent.com/33396923/82128592-f6e7ec00-97c4-11ea-8031-d07c93695f46.jpg)
+![DepDiag](https://user-images.githubusercontent.com/33396923/82128724-dc624280-97c5-11ea-8b45-d2832d843028.jpg)
+
+# Class Diagram
+
+![class-diag](https://user-images.githubusercontent.com/33396923/82128826-d0c34b80-97c6-11ea-9406-82eaaf50d556.jpg)
 
 
 
