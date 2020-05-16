@@ -14,8 +14,7 @@ This document will outline in detail the software architecture and design for th
 
 # Class Diagram
 
-![class-diag](https://user-images.githubusercontent.com/33396923/82129021-817e1a80-97c8-11ea-8079-bfe924d8f32c.jpg)
-
+![class-diag](https://user-images.githubusercontent.com/33396923/82129360-c014d480-97ca-11ea-83b0-d352d94f8877.jpg)
 
 
 
