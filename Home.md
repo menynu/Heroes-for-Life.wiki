@@ -12,6 +12,7 @@ The association work to increase the humanitarian supports by Israeli post army 
 
 ### Our project
 
+* Create Android / Apple application
 * Create database for candidates & expeditions 
 * Create basic CRM (generate reports & statistics of candidates & expeditions)
 
