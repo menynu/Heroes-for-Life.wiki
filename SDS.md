@@ -6,7 +6,7 @@ This document will outline in detail the software architecture and design for th
 #
 
 # UML Modeling
-
+## 3 Tier Diagram
 ![Arch-tier](https://user-images.githubusercontent.com/33396923/82128398-973d1100-97c3-11ea-84f1-db9b4a3ab924.jpg)
 
 # Department Diagram
