@@ -4,7 +4,7 @@
   * [Use Cases](https://github.com/menynu/Heroes-for-Life/wiki/Use-cases-and-Template)
   * [Risk assesments]( https://github.com/menynu/Heroes-for-Life/wiki/Risk-Assessment)
   * [SRS](https://github.com/menynu/Heroes-for-Life/wiki/Software-Requirements-Specification)
-  * [SDS] ()
+  * [SDS] (https://github.com/menynu/Heroes-for-Life/wiki/SDS)
 
 
 
