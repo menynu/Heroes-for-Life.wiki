@@ -1,5 +1,4 @@
-![usecase](https://user-images.githubusercontent.com/33396923/80285005-c57e8200-872a-11ea-92ba-80e63b29449d.jpeg)
-
+![Project](https://user-images.githubusercontent.com/52243163/82811643-e9ec8c00-9e99-11ea-8210-6f5c52f8ce67.jpeg)
 ***
 #### Main actors:
 * Manager (Director of association)
