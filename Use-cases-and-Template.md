@@ -29,11 +29,11 @@
 |**Name**|**Update Interview Meeting**|
 |--|--|
 |Brief Description| Volunteers can update the interview meeting's date and time for each individual candidate . (Part of "Tracking the Candidate use-case")|
-|Actors|  Volunteer, Candidate, DB.|
+|Actors| 1. Volunteer| 2. Candidate | 3. DB.|
 |Pre-conditions|  1. The volunteer must be logged in. | 2. The candidate must exist in the DB.|
-|Basic Flow|1. The volunteer enters the system <br> 2. The volunteer chooses the candidate by ID field <br> 3. The volunteer sets a valid meeting date for the interview <br> 4. The volunteer sets a valid meeting time for the interview <br> |
+|Basic Flow|1. The volunteer enters the system <br> 2. The volunteer chooses the candidate by ID field <br> 3. The volunteer sets a valid meeting date for the interview <br> 4. The volunteer sets a valid meeting time for the interview <br> 5. The volunteer presses the "Update information" button|
 |Post-condition| The interview date is now set and saved in the database|
-|Exception Flow|11. If there was a mistake in in filling the fields of the interview, an error message will pop up |
+|Exception Flow| 1. If the volunteer fails to fill in a valid date or time for the interview, an error message will pop up and he cannot update the information |
 
 
 **
@@ -41,12 +41,12 @@
 
 |**Name**|**Update Candidate Status**|
 |--|--|
-|Brief Description| Administrators can track the volunteer progress in the training process. (Part of "Tracking the Candidate use-case")|
-|Actors| Administrator, Volunteer, DB.|
-|Pre-conditions| The actor must exist in the DB.|
-|Basic Flow|1. Administrator enter the system <br> 2. Choose the Volunteer by ID field <br> 3. Choose field "Training" <br> 4. Check the progress <br> |
+|Brief Description| Volunteers can update the candidate's status regarding his attendance to the interview . (Part of "Tracking the Candidate use-case"|
+|Actors| 1. Volunteer| 2. Candidate | 3. DB.|
+|Pre-conditions|  1. The volunteer must be logged in. | 2. The candidate must exist in the DB.|
+|Basic Flow|1. The volunteer enters the system <br> 2. The volunteer chooses the candidate by ID field <br> 3. The volunteer assigns a valid status update for the candidate (Coming/not coming to the interview, attended the interview, or if any contact has been made with the candidate, etc.) <br> 4. The volunteer presses the "Update information" button|
 |Post-condition| Administrator can change the fields|
-|Exception Flow|11. If there were any error fields when the admin looking for the volunteer, an error message will pop|
+|Exception Flow|1. If the volunteer fails to fill in a valid status for the candidate, an error message will pop up and he cannot update the information | 
 
 
 **
