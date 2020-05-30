@@ -26,6 +26,18 @@
 
 **
 
+|**Name**|**Update Interview Meeting**|
+|--|--|
+|Brief Description| Volunteers can update the interview meeting's date and time for each individual candidate . (Part of "Tracking the Candidate use-case")|
+|Actors|  Volunteer, Candidate, DB.|
+|Pre-conditions|  1. The volunteer must be logged in. | 2. The candidate must exist in the DB.|
+|Basic Flow|1. The volunteer enters the system <br> 2. The volunteer chooses the candidate by ID field <br> 3. The volunteer sets a valid meeting date for the interview <br> 4. The volunteer sets a valid meeting time for the interview <br> |
+|Post-condition| The interview date is now set and saved in the database|
+|Exception Flow|11. If there was a mistake in in filling the fields of the interview, an error message will pop up |
+
+
+**
+
 
 |**Name**|**Update Candidate Status**|
 |--|--|
