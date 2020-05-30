@@ -46,3 +46,15 @@
 |Basic Flow|1.Select one of the desired tabs for statistic <br> 2. Press generate report <br> 3. Get statistic (SQL queries) <br> 4. (Optional) Send report to mail <br> 5. **(Volunteer):** <br>   a. Select expedition <br>   b. Edit if contact has made\changed <br>   c. Press save <br> 6. **(Manager):** <br>  a. Select by volunteer <br>   b. display last changes|
 |Post-condition| ... ? |
 |Exception Flow|3.If the query is empty (might be because of new expedition) message will appear |
+
+**
+
+|**Name**|**Add Delegation**|
+|--|--|
+|Brief Description|The Manager can add a delegation to the list of delegations |
+|Actors|1.Manager (Director of the Association)|
+|Pre-conditions|The actor already logged in to gain permission |
+|Basic Flow|1. Give a name to the new delegation <br> 2. Appoint a registration-deadline date for the new delegation <br> 3. Click on the "Add Delegation" button|
+|Post-condition| The delegation will now be part of the options to which a candidate can sign up for |
+|Exception Flow|1. If the manager does not give the delegation a name, he cannot add it <br> 2. If the manager does not assign the delegation a valid deadline date for registration, he cannot add it |
+
