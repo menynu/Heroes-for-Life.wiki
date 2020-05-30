@@ -20,7 +20,7 @@
 |Brief Description|The actor login into the DB system|
 |Actors|1.Volunteers<br>2. Manager (Director of association)|
 |Pre-conditions|The actor must to have a user name and password|
-|Basic Flow|1.Enter a userName <br> 2. Enter password <br> 3. Press on the button login <br> 4. If the login has been successfully performed, the user will be allowed to log in accordingly|
+|Basic Flow|1.Enter a username<br> 2. Enter password <br> 3. Press on the button login <br> 4. If the login has been successfully performed, the user will be allowed to log in accordingly|
 |Post-condition|Authorized user permission to log in|
 |Exception Flow|4.if the access is not approved, an error message will be displayed accordingly.|
 
@@ -31,9 +31,9 @@
 |Brief Description| Volunteers can update the interview meeting's date and time for each individual candidate . (Part of "Tracking the Candidate use-case")|
 |Actors| 1. Volunteer| 2. Candidate | 3. DB.|
 |Pre-conditions|  1. The volunteer must be logged in. | 2. The candidate must exist in the DB.|
-|Basic Flow|1. The volunteer enters the system <br> 2. The volunteer chooses the candidate by ID field <br> 3. The volunteer sets a valid meeting date for the interview <br> 4. The volunteer sets a valid meeting time for the interview <br> 5. The volunteer presses the "Update information" button|
-|Post-condition| The interview date is now set and saved in the database|
-|Exception Flow| 1. If the volunteer fails to fill in a valid date or time for the interview, an error message will pop up and he cannot update the information |
+|Basic Flow|1. The volunteer enters the system <br> 2. The volunteer chooses the candidate by ID field <br> 3. The volunteer sets a valid meeting date for the interview <br> 4. The volunteer sets a valid meeting time (hour) for the interview <br> 5. The volunteer presses the "Update information" button|
+|Post-condition| The interview date and time are now now set and saved in the database|
+|Exception Flow| 5. If the volunteer fails to fill in a valid date or time for the interview, an error message will pop up and he cannot update the information |
 
 
 **
@@ -45,8 +45,8 @@
 |Actors| 1. Volunteer| 2. Candidate | 3. DB.|
 |Pre-conditions|  1. The volunteer must be logged in. | 2. The candidate must exist in the DB.|
 |Basic Flow|1. The volunteer enters the system <br> 2. The volunteer chooses the candidate by ID field <br> 3. The volunteer assigns a valid status update for the candidate (Coming/not coming to the interview, attended the interview, or if any contact has been made with the candidate, etc.) <br> 4. The volunteer presses the "Update information" button|
-|Post-condition| Administrator can change the fields|
-|Exception Flow|1. If the volunteer fails to fill in a valid status for the candidate, an error message will pop up and he cannot update the information | 
+|Post-condition| The candidate's status will be updated and his status will be saved in the database|
+|Exception Flow|4. If the volunteer fails to fill in a valid status for the candidate, an error message will pop up and he cannot update the information | 
 
 
 **
@@ -57,7 +57,7 @@
 |Actors|1.Manager <br>2. Volunteers|
 |Pre-conditions|The actor already logged in to gain permission |
 |Basic Flow|1.Select one of the desired tabs for statistic <br> 2. Press generate report <br> 3. Get statistic (SQL queries) <br> 4. (Optional) Send report to mail <br> 5. **(Volunteer):** <br>   a. Select expedition <br>   b. Edit if contact has made\changed <br>   c. Press save <br> 6. **(Manager):** <br>  a. Select by volunteer <br>   b. display last changes|
-|Post-condition| ... ? |
+|Post-condition| The volunteer/manager will now have a statistical report to display regarding any query he chooses |
 |Exception Flow|3.If the query is empty (might be because of new expedition) message will appear |
 
 **
