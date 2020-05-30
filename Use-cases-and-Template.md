@@ -27,9 +27,9 @@
 **
 
 
-|Name| Volunteer Progress Tracking|
+|**Name**|**Update Candidate Status**|
 |--|--|
-|Brief Description| Administrators can track the volunteer progress in the training process.|
+|Brief Description| Administrators can track the volunteer progress in the training process. (Part of "Tracking the Candidate use-case")|
 |Actors| Administrator, Volunteer, DB.|
 |Pre-conditions| The actor must exist in the DB.|
 |Basic Flow|1. Administrator enter the system <br> 2. Choose the Volunteer by ID field <br> 3. Choose field "Training" <br> 4. Check the progress <br> |
