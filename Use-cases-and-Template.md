@@ -53,10 +53,10 @@
 |**Name**|**Add Delegation**|
 |--|--|
 |Brief Description|The Manager can add a delegation to the list of delegations |
-|Actors|1.Manager (Director of the Association)|
+|Actors|1.Manager (Director of the Association)| 2. DB
 |Pre-conditions|The actor already logged in to gain permission |
 |Basic Flow|1. Give a name to the new delegation <br> 2. Appoint a registration-deadline date for the new delegation <br> 3. Click on the "Add Delegation" button|
-|Post-condition| The delegation will now be part of the options to which a candidate can sign up for |
+|Post-condition| The delegation will now be part of the options to which a candidate can sign up for, and will be in the Database |
 |Exception Flow|1. If the manager does not give the delegation a name, he cannot add it <br> 2. If the manager does not assign the delegation a valid deadline date for registration, he cannot add it |
 
 **
@@ -64,9 +64,9 @@
 |**Name**|**Add User**|
 |--|--|
 |Brief Description|The Manager can add a user to the application, whether it is a Volunteer or a Manager |
-|Actors|1.Manager (Director of the Association)|
+|Actors|1. Manager (Director of the Association)|2. Volunteer
 |Pre-conditions|The actor must be already logged in to gain permission |
 |Basic Flow|1. Write the email address of the new username <br> 2. Give the new username a temporary first password <br>3. Assign the new user a delegation to be in charge of <br> 4. Click on the "Add User" button|
-|Post-condition| The new user will now have access to the application and will have the same permissions as any other Volunteer or Manager |
+|Post-condition| The new user will now have access to the application and will have the same permissions as any other Volunteer or Manager; he will also be added to the Database as an admin |
 |Exception Flow|1. If the manager does not give a valid email, he cannot add it <br> 2. If the manager does not assign a valid password, he cannot add it | 3. If the manager does not assign a valid Delegation to the user, he cannot add it
 
