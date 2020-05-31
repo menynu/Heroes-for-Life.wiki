@@ -11,7 +11,7 @@
 |Actors|Candidates|
 |Pre-conditions|The actor must have an email and a valid phone number|
 |Basic Flow|1. Enter full name <br> 2. Enter an email address <br> 3. Choose gender <br> 4. Enter age <br> 5. Enter home address <br> 6. Enter cellphone number <br> 7 Choose date and destination for the desired trip <br> 8. Fill extra information about previous military or national services <br> 9. List the languages the candidate is fluent in <br> 10. Press on the Submit Button <br> 11. If all the appropriate fields have been filled, the candidate will  be registered successfully, and his details will be saved in the database|
-|Post-condition|The candidate will receive an SMS verification message saying the registration was successful|
+|Post-condition|The candidate will receive an Email verification message saying the registration was successful|
 |Exception Flow|11. If there were any empty fields when the Submit Button was pressed, an error message will pop that tells him to Please fill in all required fields|
 
 **
