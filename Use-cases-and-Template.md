@@ -5,7 +5,7 @@
 * Volunteers
 * Candidates
 ***
-|*Name|Registration*|
+|*Name|**Registration**|
 |--|--|
 |Brief Description|The candidate registers in the DB system, choosing a destination and date for a trip|
 |Actors|Candidates|
@@ -26,28 +26,14 @@
 
 **
 
-|**Name**|**Update Interview Meeting**|
+|**Name**|**Tracking the candidate**|
 |--|--|
 |Brief Description| Volunteers can update the interview meeting's date and time for each individual candidate . (Part of "Tracking the Candidate use-case")|
 |Actors| 1. Volunteer| 2. Candidate | 3. DB.|
 |Pre-conditions|  1. The volunteer must be logged in. | 2. The candidate must exist in the DB.|
-|Basic Flow|1. The volunteer enters the system <br> 2. The volunteer chooses the candidate by ID field <br> 3. The volunteer sets a valid meeting date for the interview <br> 4. The volunteer sets a valid meeting time (hour) for the interview <br> 5. The volunteer presses the "Update information" button|
+|Basic Flow|1. The volunteer enters the system <br> 2. The volunteer choose a candidate in his delegation: <br> a. The volunteer sets a valid meeting date & hour for the interview <br> b. The volunteer sets the current status of the candidate <br> 3. The volunteer presses the "Update information" button|
 |Post-condition| The interview date and time are now now set and saved in the database|
-|Exception Flow| 5. If the volunteer fails to fill in a valid date or time for the interview, an error message will pop up and he cannot update the information |
-
-
-**
-
-
-|**Name**|**Update Candidate Status**|
-|--|--|
-|Brief Description| Volunteers can update the candidate's status regarding his attendance to the interview . (Part of "Tracking the Candidate use-case"|
-|Actors| 1. Volunteer| 2. Candidate | 3. DB.|
-|Pre-conditions|  1. The volunteer must be logged in. | 2. The candidate must exist in the DB.|
-|Basic Flow|1. The volunteer enters the system <br> 2. The volunteer chooses the candidate by ID field <br> 3. The volunteer assigns a valid status update for the candidate (Coming/not coming to the interview, attended the interview, or if any contact has been made with the candidate, etc.) <br> 4. The volunteer presses the "Update information" button|
-|Post-condition| The candidate's status will be updated and his status will be saved in the database|
-|Exception Flow|4. If the volunteer fails to fill in a valid status for the candidate, an error message will pop up and he cannot update the information | 
-
+|Exception Flow| 4. If the volunteer fails to fill in a valid date or time for the interview, an error message will pop up and he cannot update the information |
 
 **
 
