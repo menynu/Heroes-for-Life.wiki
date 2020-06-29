@@ -6,7 +6,7 @@
   * [SRS](https://github.com/menynu/Heroes-for-Life/wiki/Software-Requirements-Specification)
   * [SDS](https://github.com/menynu/Heroes-for-Life/wiki/SDS)
   * [Final Prod](https://github.com/menynu/Heroes-for-Life/wiki/Final-production)
-
+  * [User Manual](https://github.com/menynu/Heroes-for-Life/wiki/User-Manual)
 
 
 
